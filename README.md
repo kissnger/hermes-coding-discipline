@@ -1,6 +1,6 @@
 # Hermes Coding Discipline
 
-**coding-discipline** — 一套编码行为准则，适用于 [Hermes Agent](https://github.com/NousResearch/hermes-agent) 的 Skill 系统。源自 [Andrej Karpathy 对 LLM 编码陷阱的观察](https://x.com/karpathy/status/2015883857489522876)（由 [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) 整理），适配为 Hermes Agent 原生 SKILL.md 格式。
+**hermes-coding-discipline** — 一套编码行为准则，适用于 [Hermes Agent](https://github.com/NousResearch/hermes-agent) 的 Skill 系统。源自 [Andrej Karpathy 对 LLM 编码陷阱的观察](https://x.com/karpathy/status/2015883857489522876)（由 [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) 整理），适配为 Hermes Agent 原生 SKILL.md 格式。
 
 ## 原则
 
@@ -15,16 +15,16 @@
 
 ```bash
 # 方式一：复制 skill 到 Hermes skills 目录
-cp -r coding-discipline ~/.hermes/skills/software-development/
+cp -r hermes-coding-discipline ~/.hermes/skills/software-development/
 
 # 方式二：单次加载
-hermes -s coding-discipline
+hermes -s hermes-coding-discipline
 
 # 方式三：会话中加载
-/skill coding-discipline
+/skill hermes-coding-discipline
 
 # 方式四：永久常驻
-hermes config set agent.skills coding-discipline
+hermes config set agent.skills hermes-coding-discipline
 ```
 
 ## 与原始版本的区别
@@ -38,13 +38,9 @@ hermes config set agent.skills coding-discipline
 ## 文件结构
 
 ```
-coding-discipline/
-├── SKILL.md              ← Hermes Agent Skill 文件（核心）
-└── docs/
-    ├── design.md         ← 设计文档
-    └── references/       ← 原始材料存档
-        ├── original_claude.md
-        └── original_examples.md
+hermes-coding-discipline/
+├── SKILL.md
+└── README.md
 ```
 
 ## License

@@ -1,5 +1,5 @@
 ---
-name: coding-discipline
+name: hermes-coding-discipline
 description: "Coding discipline: think before coding, keep it simple, make surgical edits, define verification goals. For writing, reviewing, and refactoring code."
 version: 1.0.1
 author: Hermes Agent
